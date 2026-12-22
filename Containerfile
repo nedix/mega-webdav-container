@@ -95,7 +95,7 @@ RUN git clone --depth 1 --recursive https://github.com/meganz/MEGAcmd.git . \
         --sysconfdir=/etc \
         --disable-examples \
         --disable-shared \
-    && make -j$(( $(nproc) + 1 )) \
+    && make -j $(nproc) \
     && make install
 
 FROM build-base AS mitmdump
