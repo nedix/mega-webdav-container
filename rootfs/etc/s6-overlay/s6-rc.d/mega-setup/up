@@ -6,7 +6,7 @@ sleep 1
 
 ENDPOINT="$(
     HOME=/root \
-    /usr/local/bin/mega-exec webdav --port="10000" --public "$MEGA_DIRECTORY" \
+    /usr/local/bin/mega-exec webdav --port="10000" "$MEGA_DIRECTORY" \
     | awk '{print $NF}'
 )"
 
